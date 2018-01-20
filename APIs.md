@@ -2,10 +2,12 @@ Nework implements NeworkToken(NKC) which based Ethereum smart contract. It suppo
 
 # APIs
 
-```// transfer
+```
 ...
+// connect contract
 contract = web3.eth.contract(abi).at(addr)
 ...
+// transfer $value to $toAddr from $fromAddr
 contract.transfer.sendTransaction(toAddr, value, {from: fromAddr, gas: gasLimit, gasPrice: gasPrice}, _callback);
 ... 
 ```
